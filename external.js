@@ -114,3 +114,21 @@ function resetClubForm() {
 	successCard.style.display = 'none';
 	form.style.display = 'block';
 }
+
+//Js Ananiah Prince
+
+
+ document.getElementById("pledgeForm").addEventListener("submit", function(event){
+     event.preventDefault();
+	 var name = document.getElementById("userName").value.trim();
+	 var goal = document.getElementById("pledgeGoal").value;
+	 var msg = document.getElementById("pledgeMessage");
+	 
+	 if (name === ""){
+	    msg.textContent = "Please enter your name before submitting.";
+		msg.style.color = "red";
+	} else {
+	    msg.textContent = "Thank you, " + name + "! Your Goal: " + goal + ".";
+		msg.style.color = "green";
+	}
+});
