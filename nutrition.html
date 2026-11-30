@@ -13,32 +13,6 @@
 		
 	</head>
 	<body>
-	<script>
-		function bodyMassCalculator(){
-			let weight = parseFloat(document.getElementById("weight").value) ;
-			let height = parseFloat(document.getElementById("height").value);
-			
-			let result= document.getElementById("result");
-			
-			if (isNaN(weight) || isNaN(height) || weight <= 0 || height <= 0){
-			result.innerHTML = "Please enetr a correct weight and height!!"
-			} 
-			else {
-			let bmi= weight  / (height * height);
-			
-			document.getElementById("result").innerHTML= "Your Body Mass Index is " + bmi.toFixed(2); 
-			}
-		}
-		function resetBMI(){
-			document.getElementById("weight").value = "";
-			document.getElementById("height").value = "";
-			document.getElementById("result").innerHTML = "";
-			
-		}
-		function nightMode(){
-			document.body.classList.toggle("darkMode");
-		}
-	</script>
 		<div class='navBox'>
 			<div class="nav-container">
 			
@@ -47,10 +21,12 @@
 				<a href="index.html" class="logo-brand">
 					<img src="images/logo.png" alt="Logo" class="nav-logo">
 				</a>
+				
+				<button type="button" id='burgerBtn' class="burger" >☰</button>
 
 				<!-- Center Nav -->
 				
-				<ul class="nav justify-content-center">
+				<ul id='myMenu' class="nav justify-content-center">
 					<li class="nav-item">
 						<a class="nav-link" href='index.html'>Home</a>
 					</li>
@@ -142,6 +118,7 @@
 		<footer>
 			<p>&copy; 2026 Nutrition</p>
 		</footer>
+		<script src="external.js"></script>
 	</body>
 
 </html>

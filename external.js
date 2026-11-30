@@ -132,3 +132,32 @@ function resetClubForm() {
 		msg.style.color = "green";
 	}
 });
+
+
+//Js Zach O'Neill
+
+
+function bodyMassCalculator(){
+			let weight = parseFloat(document.getElementById("weight").value) ;
+			let height = parseFloat(document.getElementById("height").value);
+			
+			let result= document.getElementById("result");
+			
+			if (isNaN(weight) || isNaN(height) || weight <= 0 || height <= 0){
+			result.innerHTML = "Please enetr a correct weight and height!!"
+			} 
+			else {
+			let bmi= weight  / (height * height);
+			
+			document.getElementById("result").innerHTML= "Your Body Mass Index is " + bmi.toFixed(2); 
+			}
+		}
+		function resetBMI(){
+			document.getElementById("weight").value = "";
+			document.getElementById("height").value = "";
+			document.getElementById("result").innerHTML = "";
+			
+		}
+		function nightMode(){
+			document.body.classList.toggle("darkMode");
+		}
