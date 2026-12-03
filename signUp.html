@@ -1,0 +1,69 @@
+<!DOCTYPE>
+<html lang="en">
+    <head>
+	    <title>Sign Up</title>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		<title>Mental health</title>
+		 <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">    
+		<link rel="stylesheet" href="style.css">
+		<script src="external.js" defer></script>
+	</head>
+	
+	<body>
+
+		
+		<header>
+			<div class='navBox'>
+				<div class="nav-container">
+				
+					<!-- Logo -->
+					
+					<a href="index.html" class="logo-brand">
+						<img src="images/logo.png" alt="Logo" class="nav-logo">
+					</a>
+					<button type="button" id='burgerBtn' class="burger" >☰</button>
+					<!-- Center Nav -->
+					
+					<ul id="myMenu" class="nav justify-content-center">
+						<li class="nav-item">
+							<a class="nav-link" href='Goodhealthproject/index.html'>Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href='mentalHealth.html'>Mental Health</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href='activeLife/activeLife.html'>Active Life</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href='nutrition/nutrition.html'>Nutrition</a>
+						</li>
+					</ul>
+					<div class="nav-spacer"></div>
+				</div>
+			</div>
+		</header>
+		
+		<h1>Sign up</h1>
+		<form name="RegForm" onsubmit="return validateSignUpForm()">
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="Name" placeholder="Enter name"/>
+				<span id="name-error"></span>
+			</p>
+			
+			<p>
+				<label for="email">Email:</label>
+				<input type="text" id="email" name="Email" placeholder="Enter email"/>
+				<span id="email-error"></span>
+			</p>
+		
+		
+			<!-- I need a button for submitting -->
+			<button type="submit">submit form</button>
+		</form>
+		<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+	</body>
+	</html>
+		
+		
