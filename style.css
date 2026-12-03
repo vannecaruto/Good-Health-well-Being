@@ -281,6 +281,8 @@ footer {
   background-color: #ffffff;
 }
 
+
+
 .lifeImg {
   position: absolute;
   top: 0;
@@ -323,6 +325,8 @@ footer {
     object-fit: cover;
 }
 
+
+
 /* Why exercise matters Active life (Vannessa Caruto) */
 .lifeExerciseSection {
     margin: 50px 0;
@@ -341,7 +345,7 @@ footer {
 .lifeWhyContainer {
     display: flex;
     justify-content: center;
-    gap: 70px;
+    gap: 75px;
     flex-wrap: wrap;
 }
 
@@ -351,10 +355,13 @@ footer {
     border: 1px solid rgba(255, 255, 255, 0.6);
     border-radius: 16px;
     padding: 24px;
-    width: 300px;
+    width: 360px;
+	max-width: 100%;
     text-align: left;
     box-shadow: 0 12px 28px rgba(18, 84, 53, 0.25);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+	display: flex;
+	flex-direction: column;
 }
 
 
@@ -383,6 +390,29 @@ footer {
     color: #176b45;
     line-height: 1.5;
     margin: 0;
+}
+
+.lifeCardBtn {
+	display: inline-block;
+	margin-top: 14px;
+	padding: 10px 16px;
+	background-color: #ffffff;
+	color: #14532d; 
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 0.9rem;
+	border-radius: 8px;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.lifeCardBtn:hover {
+  background-color: #dcfce7;
+  transform: translateY(-2px);
+}
+
+.lifeWhyCard .lifeCardBtn {
+  margin-top: auto;
+  align-self: flex-start; 
 }
 
 /* Races & running club  Active life (vannessa Caruto)*/
@@ -506,16 +536,14 @@ footer {
 }
 
 .success {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	width: 32px;
-	height: 32px;
-	border-radius: 50%;
-	background: #1f6f43;
-	color: #fff;
-	font-weight: bold;
-	margin-bottom: 10px;
+	position: relative;
+  width: 45%;          /* Ocupa casi la mitad derecha del cuadro */
+  min-height: 320px;   /* Asegura buen alto aunque haya poco texto */
+  align-self: stretch; /* Estira el carrusel para igualar el alto del cuadro */
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: #ffffff;
+  flex-shrink: 0;
 }
 
 /* Workout videos Active life (Vannessa Caruto) */
