@@ -205,7 +205,7 @@ function resetClubForm() {
 	    msg.textContent = "Thank you, " + name + "! Your Goal: " + goal + ".";
 		msg.style.color = "green";
 	}
-});
+})
 
 
 //Js Zach O'Neill

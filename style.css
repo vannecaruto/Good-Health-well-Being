@@ -536,14 +536,17 @@ footer {
 }
 
 .success {
-	position: relative;
-  width: 45%;          /* Ocupa casi la mitad derecha del cuadro */
-  min-height: 320px;   /* Asegura buen alto aunque haya poco texto */
-  align-self: stretch; /* Estira el carrusel para igualar el alto del cuadro */
-  overflow: hidden;
-  border-radius: 12px;
-  background-color: #ffffff;
-  flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	margin-bottom: 12px;
+	border-radius: 50%;
+	background-color: #d8efe2;
+	color: #1f6f43;
+	font-size: 22px;
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 /* Workout videos Active life (Vannessa Caruto) */
