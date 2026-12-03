@@ -1,0 +1,151 @@
+<!--nutrition.html-->
+<!--NUTRITION PAGE ZACH O NEILL 26508949-->
+<!DOCTYPE html>
+<html lang ="en">
+
+	<head>
+		<title> Nutrition </title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+		<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous">
+		</script>
+			
+		<link rel="stylesheet" href="style.css">
+		
+	</head>
+	<body>
+		<div class='navBox'>
+			<div class="nav-container">
+			
+				<!-- Logo -->
+				
+				<a href="index.html" class="logo-brand">
+					<img src="images/logo.png" alt="Logo" class="nav-logo">
+				</a>
+				
+				<button type="button" id='burgerBtn' class="burger" >☰</button>
+
+				<!-- Center Nav -->
+				
+				<ul id='myMenu' class="nav justify-content-center">
+					<li class="nav-item">
+						<a class="nav-link" href='index.html'>Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href='mentalHealth.html'>Mental Health</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href='activeLife.html'>Active Life</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href='nutrition.html'>Nutrition</a>
+					</li>
+				</ul>
+				<div class="nav-spacer"></div>
+			</div>
+		</div>
+		<div class= "darkMode">
+			<button onclick="nightMode()"> Toggle Dark Mode </button>
+		</div>
+		<div class = "bigImage">
+			<img src= "images/bigImage.jpeg" alt = "bigPicture">
+			
+		</div>
+		
+		<div class = "topLeftImage">
+			<img src = "images/plate.jpeg" alt = "leftPicture">
+		</div>
+		<!--OPENING TEXT-->
+		<div class = "openingText">
+			<h3> How is nutrition related to your Health and Well Being? </h3>
+			<p>
+				Nutrition is one of the most important part of health and well being. Betetr nutrition can help you build a stronger immune system, reduce your risk of getting  non-communicable diseases. Non-communicable diseases are  disease that arnt passed from ine preson to another such as, Cardiovascular diseases, Diabets, and Cancer.
+			</p>	
+		</div>
+		<!--BIG TEXT-->
+		<div class = "bigText">
+			<img src = "images/SDG.webp" alt = "Sustainable Development Goal 3">
+			<h3>Sustainable Development Goal 3</h3>
+			<p>
+				UN Sustainable Development Goal 3 aims to ensure healthy lives and promote well-being for everyone, at every age. Nutrition plays an important part in thiis goal, eating healthy helps supports physical and mental strenght. 
+			</p>
+		</div>
+		<!-- MIDDLE LEFT BOX -->
+		<div class = "middleLeftBox">
+			<div class = "foodMan">
+				<img src= "images/foodMan.webp" alt = "bigPicture">
+			</div>
+			<div class = "foodManText">
+				<h3>How To Improve Nutrition</h3>
+				<br>
+				
+				<h4>1. Focus on nutrient dense foods</h4>
+				<p>
+					Focus on fruits, vegitables, lean protien source, derry without added sugars and healthy fats
+				</p>
+				
+				<h4>2. Reduce Addede Sugars intake </h4>
+				<p>
+					Excess sugar increases the risk of non-comminicable diseases. Replace sugary drinks with flavoured water and choose healthy snacks insted of sweets.
+				</p>
+				<h4>3. Improve Meal Planning </h4>
+				<p>
+					Prepare meals at home to avoid unheakthy takeaways. Check reastaraunt meals before going to eat and plan meals to include healthy foods and portions. 
+				</p>
+			</div>
+		</div>
+		</div>
+		
+		
+		<div class = "middleTopRightIMG">
+			<img src = "images/worldPic.avif" alt = "middleTopRightIMG">
+		</div>
+		<div class = "middleBottomRightText">
+			<h3> Nutrition around the world </h3>
+			<p>
+				Nutrition looks different around the world. Every country has its own individual traditonal dishes, eating habits, and different expectations and spproaches  to healthy living. However, access to nutrisiouse food is not equal globaly. There are millions of people each year that struggle from malnutriton, food insecurity, poverty and obesity. Good nutrition is essential for physical growth, brain deveopment, and prevention of diseases. Many of these of those who suffer from malnutrition have no control on what or when they can eat. Many of these people are affected ny things out of there control, such as poverty, climate vhange, conflict, inequality and liited access to propper healthcare.   
+			</p>
+		</div>
+		<div class = "bottomBox">
+			<div class="leftSpace">
+				<h3>BMI In Nutrition</h3>
+				<p>
+					Body mass index (BMI) is the numerical value calculated from your weight and height, used to give you a calculated weight status, underweight, healthy weight, overweight or obesity. BMI is acurate for majority of the population, but it can be inaccurate for individules. Due to it ignoring body fat distribution, as well as also not being able to distinguish the differece  between muscle and body fat.
+					<br>
+					BMI is not just a measurement of weight status but is also a measure of a persons nutritional needs. For example, a persom with high body fat would have different nutritional needs than someone with a lower body fat.  
+				</p>
+			</div>
+			
+			<div class= "bottomMiddleIMG">
+				<img src = "images/BMI-picture.jpeg" alt = "bottomBoxMiddle">
+			</div>
+			
+			<div class = "bmiCalculator">
+				<h2> BMI Calculator </h2>
+				
+				<label  for = "weight"> weight (kg): </label>
+				<input type = "number" id = "weight" placeholder = "Enter weight">
+				<br>
+				<label for = "height"> Height (m): </label>
+				<input type = "number" id = "height" placeholder = "Enter height">
+				<br>
+				
+				<div class="bmiButtonResult">
+					<button type="button" onclick = "bodyMassCalculator()">Calculate You're BMI </button>
+					
+					<button type="button" onclick = "resetBMI()">
+						Reset
+					</button>
+					
+					<p id = "result"> </p>
+				</div>
+				
+			</div>
+
+		</div>
+		<footer>
+			<p>&copy; 2026 Nutrition</p>
+		</footer>
+		<script src="external.js"></script>
+	</body>
+
+</html>
