@@ -33,20 +33,6 @@ function validateSignUpForm() {
   }
 }
 
-// Js running menu
-const burgerBtn = document.getElementById("burgerBtn");
-const myMenu = document.getElementById("myMenu");
-
-if (burgerBtn && myMenu) {
-  burgerBtn.addEventListener("click", function () {
-    if (myMenu.style.display === "block") {
-      myMenu.style.display = "none";
-    } else {
-      myMenu.style.display = "block";
-    }
-  });
-}
-
 function validateRunningForm() {
   const name = document.getElementById("name").value.trim();
   const email = document.getElementById("email").value.trim();
