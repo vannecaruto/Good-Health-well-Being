@@ -379,6 +379,11 @@ footer {
     background-color: #e0e0e0;
 }
 
+.lifeWhyImg.sdgLogo {
+  object-fit: contain;
+  background-color: #259b48;
+}
+
 .lifeWhyImg h3 {
     font-size: 18px;
     color: #111;
