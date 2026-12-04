@@ -876,6 +876,21 @@ footer {
 
 /*nutrition.css*/
 
+.topLine{
+	display:flex;
+	align-items: center;
+}
+
+.nutritionTitle{
+	text-align: center;
+	margin-left: 30%;
+	background-color:#176b45;
+	border: 2px solid black;
+	padding: 10px;
+	border-radius: 8%;
+	color: white;
+	
+}
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f9f4;
@@ -930,9 +945,9 @@ footer {
 	color: white;
 }
 .darkMode button {
-	border-radius: 80%;
+	border-radius: 40%;
 	background-color: #176b45;
-	 cursor: pointer;
+	cursor: pointer;
 }
 
 .darkMode h1
