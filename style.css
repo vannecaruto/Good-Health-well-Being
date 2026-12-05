@@ -209,12 +209,12 @@ footer {
 }
 
 .navBox .nav-link {
-    color: #ffffff !important;
+    color: #fff !important;
 }
 
 .navBox .nav-link:hover,
 .navBox .nav-link:focus {
-  color: #ffff !important; 
+  color: #fff !important; 
   background-color: rgba(255, 255, 255, 0.12); 
   border-radius: 6px;
 }
@@ -351,7 +351,7 @@ footer {
 
 .lifeWhyCard {
     background: #125435;
-	color: #ffff;
+	color: #fff;
     border: 1px solid rgba(255, 255, 255, 0.6);
     border-radius: 16px;
     padding: 24px;
@@ -384,24 +384,12 @@ footer {
   background-color: #259b48;
 }
 
-.lifeWhyImg h3 {
-    font-size: 18px;
-    color: #111;
-    margin-bottom: 8px;
-}
-
-.lifeWhyImg p {
-    font-size: 14px;
-    color: #176b45;
-    line-height: 1.5;
-    margin: 0;
-}
 
 .lifeCardBtn {
 	display: inline-block;
 	margin-top: 14px;
 	padding: 10px 16px;
-	background-color: #ffffff;
+	background-color: #fff;
 	color: #14532d; 
 	text-decoration: none;
 	font-weight: 600;
@@ -438,7 +426,7 @@ footer {
     min-width: 280px;
     background: #eaf4ec;
     padding: 15px;
-    border: 3px solid #ffff;
+    border: 3px solid #fff;
     border-radius: 6px;
 }
 
@@ -449,20 +437,24 @@ footer {
 
 .infoRunning {
     display: flex;
-    align-items: center;
-    gap: 10px;
+	align-items: stretch;
+	gap: 10px;
+	flex: 1;
 }
+
+
 
 .runningBox{
 	display: flex;
 	align-items: center;
 	gap: 10px;
-	background-color: #ffffff;
+	background-color: #fff;
 	border: 3px solid #125435;
 	border-radius: 8px;
 	padding: 6px 10px;
 	margin-top: 8px;
 }
+
 
 .runningBox img{
 	width: 140px;
@@ -479,13 +471,20 @@ footer {
 	background: #eaf4ec;
 }
 
+
 .mediumRunningBox{
 	border: 2px solid #125435;
-	padding: 16px 60px;
+	padding: 16px 24px;
 	border-radius: 5px;
 	text-align: center;
 	background: #eaf4ec;
+	flex: 1;
+	min-height: 76px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
+
 
 /*Form Active life (vannessa Caruto)*/
 .form-group-custom {
@@ -523,7 +522,7 @@ footer {
 .btn-primary {
     background-color: #176B45 !important;
     border-color: #176B45 !important;
-    color: #ffffff !important;
+    color: #fff !important;
 }
 
 .btn-primary:hover {
@@ -564,7 +563,7 @@ footer {
 }
 
 .videoBox {
-	background: #ffff;
+	background: #fff;
 	color: #125435;
     border: 3px solid #125435;
     padding: 15px;
@@ -616,12 +615,12 @@ footer {
     pointer-events: none;
 }
 
-/* Hiding Botton */
+/* Hiding Button */
 .btn-menu {
     display: none;
     background: none;
-    border: 1px solid #ffffff;
-    color: #ffffff;
+    border: 1px solid #fff;
+    color: #fff;
     font-size: 22px;
     padding: 4px 10px;
     border-radius: 5px;
@@ -706,6 +705,30 @@ footer {
         text-align: left;
 		min-width: 0;
 		max-width: 100%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .runningBox {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .runningBox img {
+        width: 100%;
+        height: 140px;
+    }
+
+    .infoRunning {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .smallRunningBox,
+    .mediumRunningBox {
+        width: 100%;
+        text-align: left;
     }
 }
 
