@@ -253,7 +253,7 @@ footer {
     gap: 30px;
     background: #eaf4ec;
     padding: 30px;
-    border: 2px solid #ddd;
+    border: 2px solid #fff;
     border-radius: 8px;
     margin-bottom: 40px;
 }
@@ -278,7 +278,7 @@ footer {
   height: 260px;
   overflow: hidden;
   border-radius: 12px;
-  background-color: #ffffff;
+  background-color: #fff;
 }
 
 
@@ -376,7 +376,6 @@ footer {
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 15px;
-    background-color: #e0e0e0;
 }
 
 .lifeWhyImg.sdgLogo {
@@ -390,7 +389,7 @@ footer {
 	margin-top: 14px;
 	padding: 10px 16px;
 	background-color: #fff;
-	color: #14532d; 
+	color: #176b45; 
 	text-decoration: none;
 	font-weight: 600;
 	font-size: 0.9rem;
@@ -414,7 +413,7 @@ footer {
     justify-content: space-between;
     gap: 20px;
     background: #125435;
-    border: 2px solid #ddd;
+    border: 2px solid #fff;
     border-radius: 8px;
     padding: 20px;
     flex-wrap: wrap;
@@ -531,10 +530,6 @@ footer {
 }
 
 .success-card {
-	background: #f2fbf6;
-	border: 1px solid #b7e4c7;
-	border-left: 5px solid #1f6f43;
-	border-radius: 10px;
 	padding: 20px;
 	margin-top: 12px;
 }
@@ -544,8 +539,6 @@ footer {
 	height: 44px;
 	margin-bottom: 12px;
 	border-radius: 50%;
-	background-color: #d8efe2;
-	color: #1f6f43;
 	font-size: 22px;
 	font-weight: bold;
 	display: flex;
@@ -913,53 +906,6 @@ footer {
 	border-radius: 8%;
 	color: white;
 	
-}
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f9f4;
-    color: #333;
-    padding: 20px;
-    margin: 0;
-	line-height: 1.6;
-}
-
-
-.navBox {
-    background-color: #176b45;
-    border: 2px solid #ddd;
-    border-radius: 8px;
-    padding: 10px 20px;
-    margin-bottom: 30px;
-	
-}
-
-.navBox .nav-link {
-    color: #ffffff !important;
-}
-
-.nav-container {
-	background-color: #176b45;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.nav-logo {
-    height: 45px;
-    width: auto;
-    object-fit: contain;
-}
-.nav-spacer {
-    width: 45px; 
-}
-
-/* FOOTER */
-footer {
-    background-color: #176b45;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 30px;
 }
 
 /* DARK MODE */
