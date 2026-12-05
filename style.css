@@ -198,7 +198,7 @@ footer {
 
 
 /*   Active life page (Vannessa Caruto) */
-
+/* Main navigation bar container and link hover */
 .navBox {
     background-color: #176b45;
     border: 2px solid #ddd;
@@ -235,6 +235,8 @@ footer {
     width: 45px; 
 }
 
+/* Mobile burger button (hidden on desktop screens) */
+
 .burger {
 	display: none;
 	background: none;
@@ -245,7 +247,8 @@ footer {
 	border-radius: 5px;
 }
 
-/* Hero section Active life (Vannessa Caruto) */
+
+/* Hero section layout using Flexbox Active life (Vannessa Caruto) */
 .lifeHero {
     display: flex;
     align-items: center;
@@ -271,6 +274,8 @@ footer {
     color: #176b45;
     line-height: 1.5;
 }
+
+/* Automatic image carousel: 12s cycle showing 3 images for 4s each */
 
 .lifeCarrusel {
   position: relative;
@@ -301,6 +306,8 @@ footer {
 .lifeImg:nth-child(1) { animation-delay: 0s; }
 .lifeImg:nth-child(2) { animation-delay: 4s; }
 .lifeImg:nth-child(3) { animation-delay: 8s; }
+
+/* Makes each image slowly appear and disappear */
 
 @keyframes changePhoto {
 	0% { opacity: 0; }
@@ -402,12 +409,14 @@ footer {
   transform: translateY(-2px);
 }
 
+/* Keeps action buttons aligned at the bottom of each card*/
+
 .lifeWhyCard .lifeCardBtn {
   margin-top: auto;
   align-self: flex-start; 
 }
 
-/* Races & running club  Active life (vannessa Caruto)*/
+/* Races and running club two-column container  Active life (vannessa Caruto)*/
 .bottom {
     display: flex;
     justify-content: space-between;
@@ -486,6 +495,7 @@ footer {
 
 
 /*Form Active life (vannessa Caruto)*/
+/* Custom form layout and green button colors */
 .form-group-custom {
     display: flex;
     align-items: center;
@@ -594,6 +604,8 @@ footer {
     opacity: 0.85;
 }
 
+/*play button centered over the thumbnail */
+
 .play-overlay {
     position: absolute;
     top: 50%;
@@ -621,6 +633,8 @@ footer {
 
 
 /*   Responsive page Vannessa Caruto */
+
+/* Tablet and medium screens: collapse menu, stack hero, and hide intro text */
 
 @media (max-width: 1024px) {
     .nav-container {
@@ -700,6 +714,8 @@ footer {
 		max-width: 100%;
     }
 }
+
+/* Adjusts race info boxes to stack vertically on smaller desktop/tablet widths */
 
 @media (max-width: 1200px) {
     .runningBox {
