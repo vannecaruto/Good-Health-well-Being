@@ -192,8 +192,10 @@ function resetClubForm() {
 //Js Ananiah Prince
 
 
- document.getElementById("pledgeForm").addEventListener("submit", function(event){
-     event.preventDefault();
+ const pledgeForm = document.getElementById("pledgeForm")
+if (pledgeForm) {
+	pledgeForm.addEventlistener("submit", function(event) {
+		event.preventDefault();
 	 var name = document.getElementById("userName").value.trim();
 	 var goal = document.getElementById("pledgeGoal").value;
 	 var msg = document.getElementById("pledgeMessage");
@@ -205,7 +207,8 @@ function resetClubForm() {
 	    msg.textContent = "Thank you, " + name + "! Your Goal: " + goal + ".";
 		msg.style.color = "green";
 	}
-})
+});
+}
 
 
 //Js Zach O'Neill

@@ -793,7 +793,7 @@ footer {
 
 .placholder-box{
 	background-color: #f4f4f4;
-	border:2px solid #bb;
+	border:2px solid #bbb;
 	height: 200px;
 	display:flex;
 	align-items: center;
@@ -853,7 +853,7 @@ footer {
 .cta-banner{
 	background-color:#E5E5E5;
 	padding: 25px;
-	text-align:cneter;
+	text-align:center;
 	margin-bottom: 25px;
 }
 
@@ -865,7 +865,7 @@ footer {
 	background-color:#E5E5E5;
 	padding:15px;
 	text-align:center;
-	fontsize:14px;
+	font-size:14px;
 }
 
 
@@ -899,6 +899,21 @@ footer {
 
 /*nutrition.css*/
 
+.topLine{
+	display:flex;
+	align-items: center;
+}
+
+.nutritionTitle{
+	text-align: center;
+	margin-left: 30%;
+	background-color:#176b45;
+	border: 2px solid black;
+	padding: 10px;
+	border-radius: 8%;
+	color: white;
+	
+}
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f9f4;
@@ -953,14 +968,11 @@ footer {
 	color: white;
 }
 .darkMode button {
-	border-radius: 80%;
+	border-radius: 40%;
 	background-color: #176b45;
-	 cursor: pointer;
+	cursor: pointer;
 }
-.darkMode div{
-	background: ;
-	color: white;
-}
+
 .darkMode h1
 .darkMode h2
 .darkMode h3
@@ -982,7 +994,7 @@ footer {
 .bigImage img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -1001,7 +1013,7 @@ footer {
 .topLeftImage img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
@@ -1083,7 +1095,7 @@ footer {
 .middleTopRightIMG img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
