@@ -5,6 +5,7 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="author" content="Vannessa Caruto">
 		<title>Active Life</title>
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 		<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous">
@@ -12,7 +13,9 @@
 		<link rel="stylesheet" href="style.css">
 	</head>
 	<body>
-		<div class='navBox'>
+		<!-- Navigation bar & mobile menu toggle -->
+		
+		<div class="navBox">
 			<div class="nav-container">
 			
 				<!-- Logo -->
@@ -25,23 +28,26 @@
 
 				<!-- Center Nav -->
 				
-				<ul id='myMenu' class="nav justify-content-center">
+				<ul id="myMenu" class="nav justify-content-center">
 					<li class="nav-item">
-						<a class="nav-link" href='index.html'>Home</a>
+						<a class="nav-link" href="index.html">Home</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href='mentalHealth.html'>Mental Health</a>
+						<a class="nav-link" href="mentalHealth.html">Mental Health</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href='activeLife.html'>Active Life</a>
+						<a class="nav-link" href="activeLife.html">Active Life</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link" href='nutrition.html'>Nutrition</a>
+						<a class="nav-link" href="nutrition.html">Nutrition</a>
 					</li>
 				</ul>
 				<div class="nav-spacer"></div>
 			</div>
 		</div>
+		
+		<!-- Hero section & image carousel -->
+		
 		<div class="lifeHero">
 			<div class="lifeText">
 				<h1>Live an Active Life</h1>
@@ -50,9 +56,9 @@
 			</div>
 			<div class="lifeImageBox">
 				<div class="lifeCarrusel">
-					<img src="images/activeLife1.jpg" class="lifeImg" alt="..">
-					<img src="images/yoga.jpg" class="lifeImg" alt="">
-					<img src="images/class.jpg" class="lifeImg" alt="..">
+					<img src="images/activeLife1-vc.jpg" class="lifeImg" alt="People running outdoors">
+					<img src="images/yoga-vc.avif" class="lifeImg" alt="Person practicing yoga outdoors">
+					<img src="images/class-vc.jpg" class="lifeImg" alt="Group fitness class training together">
 				</div>
 
 			</div>
@@ -66,29 +72,30 @@
 			<div class="lifeWhyContainer">
 			
 				<!-- small box 1 -->
+				
 				<div class="lifeWhyCard">
-					<img src="images/diseases-vc.jpg" alt="chronic diseases" class="lifeWhyImg">
+					<img src="images/diseases-vc.jpg" alt="Runner in red shirt checking smartwatch outdoors" class="lifeWhyImg">
 					<h3>Preventing Chronic Diseases</h3>
 					<p>UN SDG Target 3.4 focuses on reducing premature deaths from non-communicable diseases through prevention. Regular physical activity strengthens the heart, improves circulation, and helps lower long-term health risks.</p>
-					<a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" class="lifeCardBtn"> WHO Physical Activity Guide</a>
+					<a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" class="lifeCardBtn"> WHO Physical Activity Guide</a>
 				</div>
 
 				<!-- small box 2 -->
 				
 				<div class="lifeWhyCard">
-					<img src="images/zeroStress.jpg" alt="Zero stress" class="lifeWhyImg">
+					<img src="images/zeroStress-vc.jpg" alt="Group sitting calmly on mats" class="lifeWhyImg">
 					<h3>Active Lifestyles & Prevention</h3>
 					<p>UN SDG Target 3.5 aims to strengthen the prevention of substance abuse. Running clubs and structured physical routines provide healthy outlets, build positive peer support, and help prevent substance misuse.</p>
-					<a href="https://www.unodc.org/unodc/en/prevention/youth-initiative.html" target="_blank" rel="noopener noreferrer" class="lifeCardBtn"> UNODC Sport &amp; Prevention</a>
+					<a href="https://www.unodc.org/unodc/en/prevention/youth-initiative.html" target="_blank" class="lifeCardBtn"> UNODC Sport &amp; Prevention</a>
 				</div>
 
 				<!-- small box 3 -->
 				
 				<div class="lifeWhyCard">
-					<img src="images/allAges-vc.jpg" alt="active life all ages" class="lifeWhyImg">
-					<h3>Active Lives for All Ages</h3>
-					<p>SDG 3 promotes health and wellbeing for people of all ages. Free, community-based options like walking, local park runs, and simple home workouts make staying active accessible without high costs.</p>
-					<a href="https://www.parkrun.ie/" target="_blank" rel="noopener noreferrer" class="lifeCardBtn">Join Free Community Runs</a>
+					<img src="images/SDG-vc.webp" alt="SDG 3 Good Health and Well-being green icon" class="lifeWhyImg sdgLogo">
+					<h3>Ensure Healthy Lives</h3>
+					<p>The new goal for Global Health promotes healthy lifestyles, preventive measures, and tools to lead a healthy and active life.</p>
+					<a href="https://globalgoals.org/goals/3-good-health-and-well-being/" target="_blank" class="lifeCardBtn">Learn More About SDG 3</a>
 				</div>
 			</div>
 		</div>
@@ -96,29 +103,33 @@
 		<div class="bottom">
 			<div class="lifeRacesBox">
 				<h3>Upcoming Races</h3>
+				
 				<!-- micro box 1 -->
+				
 				<div class="runningBox">
-					<img src="images/runningOne.jpg" alt="" class="">
-					<div class='infoRunning'>
+					<img src="images/runningOne-vc.avif" alt="Group of people running on the street">
+					<div class="infoRunning">
 						<div class="smallRunningBox">
 							<h4>31/01/2027</h4>
 							<h5>10:00am</h5>
 						</div>
 						<div class="mediumRunningBox">
-							<p>Life style sport dundalk half marathon & 10K</p>
+							<p>Life style sport dundalk half marathon &amp; 10K</p>
 						</div>	
 					</div>	
 				</div>
+				
 				<!-- micro box 2 -->
+				
 				<div class="runningBox">
-					<img src="images/runningTwo.jpg" alt="" class="">
-					<div class='infoRunning'>
+					<img src="images/runningTwo-vc.avif" alt="Group of people running on the street">
+					<div class="infoRunning">
 						<div class="smallRunningBox">
 							<h4>20/02/2027</h4>
 							<h5>10:00am</h5>
 						</div>	
 						<div class="mediumRunningBox">
-							<p>Annaloughan Loop 10k & 16k trail run</p>
+							<p>Annaloughan Loop 10k &amp; 16k trail run</p>
 						</div>	
 					</div>	
 				</div>
@@ -129,17 +140,17 @@
 				<form id="runningClubForm" name='RegForm' onsubmit='return validateLifeForm()'>
 					<div class="form-group-custom">
 						<label for="name">Full Name</label>
-						<input type="text" class="form-control" id="name" placeholder='Enter name'>
+						<input type="text" class="form-control" id="name" placeholder="Enter name">
 					</div>
 					
 					<div class="form-group-custom">
 						<label for="email">Email address</label>
-						<input type="text" class="form-control" id="email" placeholder='Enter email'>
+						<input type="text" class="form-control" id="email" placeholder="Enter email">
 					</div>
 					
 					<div class="form-group-custom">
 						<label for="phone">Phone number</label>
-						<input type="tel" class="form-control" id="phone" placeholder='Enter phone'>
+						<input type="tel" class="form-control" id="phone" placeholder="Enter phone">
 					</div>
 		
 					<div class="form-group-checkbox">
@@ -154,8 +165,12 @@
 					</div>
 					
 					<button type="submit" class="btn btn-primary btn-sm">Submit</button>
+					
 					<p id="formMessage" style="margin-top: 10px; font-weight: bold;"></p>
 				</form>
+				
+				<!-- Confirmation card shown after form submission -->
+				
 				<div id="successCard" class="success-card" style="display: none;">
 					<div class="success">✓</div>
 					<h3 id="successTitle">You're in!</h3>
@@ -168,18 +183,21 @@
 			
 		</div>	
 		
+		<!-- Workout & meditation video links -->
+		
 		<h2 class="lifeTitle">WORKOUT & MEDITATION VIDEOS</h2>
 
 		<div class="lifeWorkoutContainer">
         
         <!-- medium box 1 -->
+		
 			<div class="videoBox">
 				<div>
 					<h3>Meditation online classes</h3>
 				</div>
 				
 				<a href="https://www.youtube.com/watch?v=vjOJDwQLof4" target="_blank" class="lifeVideoBox">
-					<img src="images/selfLoveMeditation.jpg" alt="Ver video on YouTube">
+					<img src="images/selfLoveMeditation-vc.jpg" alt="10-minute self-love guided meditation video thumbnail">
 					<span class="play-overlay">▶</span>
 				</a>
 				
@@ -189,13 +207,14 @@
 			</div>
 
         <!-- medium box 2 -->
+		
 			<div class="videoBox">
 				<div>
 					<h3>Daily Yoga Online Class</h3>
 				</div>
 				
 				<a href="https://www.youtube.com/watch?v=2eC7TlC2NLs" target="_blank" class="lifeVideoBox">
-					<img src="images/dailyYoga.jpg" alt="Ver video on YouTube">
+					<img src="images/dailyYoga-vc.jpg" alt="30-minute daily yoga flow video thumbnail">
 					<span class="play-overlay">▶</span>
 				</a>
 				
@@ -205,13 +224,14 @@
 			</div>
 
         <!-- medium box 3 -->
+		
 			<div class="videoBox">
 				<div>
 					<h3>Cardio Hit Workout</h3>
 				</div>
 				
 				<a href="https://www.youtube.com/watch?v=FeR-4_Opt-g" target="_blank" class="lifeVideoBox">
-					<img src="images/cardioHitWorkout.jpg" alt="Ver video on YouTube">
+					<img src="images/cardioHitWorkout-vc.jpg" alt="Standing cardio HIT workout video thumbnail">
 					<span class="play-overlay">▶</span>
 				</a>
 				
@@ -220,6 +240,9 @@
 				</div>
 			</div>
 		</div>
+		
+		<!-- Page footer -->
+		
 		<footer>
 			<p>&copy; 2026 Good Health & Well-being</p>
 		</footer>

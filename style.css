@@ -198,7 +198,7 @@ footer {
 
 
 /*   Active life page (Vannessa Caruto) */
-
+/* Main navigation bar container and link hover */
 .navBox {
     background-color: #176b45;
     border: 2px solid #ddd;
@@ -209,12 +209,12 @@ footer {
 }
 
 .navBox .nav-link {
-    color: #ffffff !important;
+    color: #fff !important;
 }
 
 .navBox .nav-link:hover,
 .navBox .nav-link:focus {
-  color: #ffff !important; 
+  color: #fff !important; 
   background-color: rgba(255, 255, 255, 0.12); 
   border-radius: 6px;
 }
@@ -235,6 +235,8 @@ footer {
     width: 45px; 
 }
 
+/* Mobile burger button (hidden on desktop screens) */
+
 .burger {
 	display: none;
 	background: none;
@@ -245,7 +247,8 @@ footer {
 	border-radius: 5px;
 }
 
-/* Hero section Active life (Vannessa Caruto) */
+
+/* Hero section layout using Flexbox Active life (Vannessa Caruto) */
 .lifeHero {
     display: flex;
     align-items: center;
@@ -253,7 +256,7 @@ footer {
     gap: 30px;
     background: #eaf4ec;
     padding: 30px;
-    border: 2px solid #ddd;
+    border: 2px solid #fff;
     border-radius: 8px;
     margin-bottom: 40px;
 }
@@ -272,13 +275,15 @@ footer {
     line-height: 1.5;
 }
 
+/* Automatic image carousel: 12s cycle showing 3 images for 4s each */
+
 .lifeCarrusel {
   position: relative;
   width: 400px;
   height: 260px;
   overflow: hidden;
   border-radius: 12px;
-  background-color: #ffffff;
+  background-color: #fff;
 }
 
 
@@ -301,6 +306,8 @@ footer {
 .lifeImg:nth-child(1) { animation-delay: 0s; }
 .lifeImg:nth-child(2) { animation-delay: 4s; }
 .lifeImg:nth-child(3) { animation-delay: 8s; }
+
+/* Makes each image slowly appear and disappear */
 
 @keyframes changePhoto {
 	0% { opacity: 0; }
@@ -351,7 +358,7 @@ footer {
 
 .lifeWhyCard {
     background: #125435;
-	color: #ffff;
+	color: #fff;
     border: 1px solid rgba(255, 255, 255, 0.6);
     border-radius: 16px;
     padding: 24px;
@@ -376,28 +383,20 @@ footer {
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 15px;
-    background-color: #e0e0e0;
 }
 
-.lifeWhyImg h3 {
-    font-size: 18px;
-    color: #111;
-    margin-bottom: 8px;
+.lifeWhyImg.sdgLogo {
+  object-fit: contain;
+  background-color: #259b48;
 }
 
-.lifeWhyImg p {
-    font-size: 14px;
-    color: #176b45;
-    line-height: 1.5;
-    margin: 0;
-}
 
 .lifeCardBtn {
 	display: inline-block;
 	margin-top: 14px;
 	padding: 10px 16px;
-	background-color: #ffffff;
-	color: #14532d; 
+	background-color: #fff;
+	color: #176b45; 
 	text-decoration: none;
 	font-weight: 600;
 	font-size: 0.9rem;
@@ -410,18 +409,20 @@ footer {
   transform: translateY(-2px);
 }
 
+/* Keeps action buttons aligned at the bottom of each card*/
+
 .lifeWhyCard .lifeCardBtn {
   margin-top: auto;
   align-self: flex-start; 
 }
 
-/* Races & running club  Active life (vannessa Caruto)*/
+/* Races and running club two-column container  Active life (vannessa Caruto)*/
 .bottom {
     display: flex;
     justify-content: space-between;
     gap: 20px;
     background: #125435;
-    border: 2px solid #ddd;
+    border: 2px solid #fff;
     border-radius: 8px;
     padding: 20px;
     flex-wrap: wrap;
@@ -433,7 +434,7 @@ footer {
     min-width: 280px;
     background: #eaf4ec;
     padding: 15px;
-    border: 3px solid #ffff;
+    border: 3px solid #fff;
     border-radius: 6px;
 }
 
@@ -444,20 +445,24 @@ footer {
 
 .infoRunning {
     display: flex;
-    align-items: center;
-    gap: 10px;
+	align-items: stretch;
+	gap: 10px;
+	flex: 1;
 }
+
+
 
 .runningBox{
 	display: flex;
 	align-items: center;
 	gap: 10px;
-	background-color: #ffffff;
+	background-color: #fff;
 	border: 3px solid #125435;
 	border-radius: 8px;
 	padding: 6px 10px;
 	margin-top: 8px;
 }
+
 
 .runningBox img{
 	width: 140px;
@@ -474,15 +479,23 @@ footer {
 	background: #eaf4ec;
 }
 
+
 .mediumRunningBox{
 	border: 2px solid #125435;
-	padding: 16px 60px;
+	padding: 16px 24px;
 	border-radius: 5px;
 	text-align: center;
 	background: #eaf4ec;
+	flex: 1;
+	min-height: 76px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
+
 /*Form Active life (vannessa Caruto)*/
+/* Custom form layout and green button colors */
 .form-group-custom {
     display: flex;
     align-items: center;
@@ -518,7 +531,7 @@ footer {
 .btn-primary {
     background-color: #176B45 !important;
     border-color: #176B45 !important;
-    color: #ffffff !important;
+    color: #fff !important;
 }
 
 .btn-primary:hover {
@@ -527,23 +540,20 @@ footer {
 }
 
 .success-card {
-	background: #f2fbf6;
-	border: 1px solid #b7e4c7;
-	border-left: 5px solid #1f6f43;
-	border-radius: 10px;
 	padding: 20px;
 	margin-top: 12px;
 }
 
 .success {
-	position: relative;
-  width: 45%;          /* Ocupa casi la mitad derecha del cuadro */
-  min-height: 320px;   /* Asegura buen alto aunque haya poco texto */
-  align-self: stretch; /* Estira el carrusel para igualar el alto del cuadro */
-  overflow: hidden;
-  border-radius: 12px;
-  background-color: #ffffff;
-  flex-shrink: 0;
+	width: 44px;
+	height: 44px;
+	margin-bottom: 12px;
+	border-radius: 50%;
+	font-size: 22px;
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 /* Workout videos Active life (Vannessa Caruto) */
@@ -556,7 +566,7 @@ footer {
 }
 
 .videoBox {
-	background: #ffff;
+	background: #fff;
 	color: #125435;
     border: 3px solid #125435;
     padding: 15px;
@@ -594,6 +604,8 @@ footer {
     opacity: 0.85;
 }
 
+/*play button centered over the thumbnail */
+
 .play-overlay {
     position: absolute;
     top: 50%;
@@ -608,12 +620,12 @@ footer {
     pointer-events: none;
 }
 
-/* Hiding Botton */
+/* Hiding Button */
 .btn-menu {
     display: none;
     background: none;
-    border: 1px solid #ffffff;
-    color: #ffffff;
+    border: 1px solid #fff;
+    color: #fff;
     font-size: 22px;
     padding: 4px 10px;
     border-radius: 5px;
@@ -621,6 +633,8 @@ footer {
 
 
 /*   Responsive page Vannessa Caruto */
+
+/* Tablet and medium screens: collapse menu, stack hero, and hide intro text */
 
 @media (max-width: 1024px) {
     .nav-container {
@@ -701,6 +715,32 @@ footer {
     }
 }
 
+/* Adjusts race info boxes to stack vertically on smaller desktop/tablet widths */
+
+@media (max-width: 1200px) {
+    .runningBox {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .runningBox img {
+        width: 100%;
+        height: 140px;
+    }
+
+    .infoRunning {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .smallRunningBox,
+    .mediumRunningBox {
+        width: 100%;
+        text-align: left;
+    }
+}
+
 /*   Mental health page (Arthur Terry) */
 
 
@@ -762,7 +802,7 @@ footer {
 
 .placholder-box{
 	background-color: #f4f4f4;
-	border:2px solid #bb;
+	border:2px solid #bbb;
 	height: 200px;
 	display:flex;
 	align-items: center;
@@ -822,7 +862,7 @@ footer {
 .cta-banner{
 	background-color:#E5E5E5;
 	padding: 25px;
-	text-align:cneter;
+	text-align:center;
 	margin-bottom: 25px;
 }
 
@@ -834,7 +874,7 @@ footer {
 	background-color:#E5E5E5;
 	padding:15px;
 	text-align:center;
-	fontsize:14px;
+	font-size:14px;
 }
 
 
@@ -868,52 +908,20 @@ footer {
 
 /*nutrition.css*/
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f9f4;
-    color: #333;
-    padding: 20px;
-    margin: 0;
-	line-height: 1.6;
+.topLine{
+	display:flex;
+	align-items: center;
 }
 
-
-.navBox {
-    background-color: #176b45;
-    border: 2px solid #ddd;
-    border-radius: 8px;
-    padding: 10px 20px;
-    margin-bottom: 30px;
+.nutritionTitle{
+	text-align: center;
+	margin-left: 30%;
+	background-color:#176b45;
+	border: 2px solid black;
+	padding: 10px;
+	border-radius: 8%;
+	color: white;
 	
-}
-
-.navBox .nav-link {
-    color: #ffffff !important;
-}
-
-.nav-container {
-	background-color: #176b45;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.nav-logo {
-    height: 45px;
-    width: auto;
-    object-fit: contain;
-}
-.nav-spacer {
-    width: 45px; 
-}
-
-/* FOOTER */
-footer {
-    background-color: #176b45;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 30px;
 }
 
 /* DARK MODE */
@@ -922,14 +930,11 @@ footer {
 	color: white;
 }
 .darkMode button {
-	border-radius: 80%;
+	border-radius: 40%;
 	background-color: #176b45;
-	 cursor: pointer;
+	cursor: pointer;
 }
-.darkMode div{
-	background: ;
-	color: white;
-}
+
 .darkMode h1
 .darkMode h2
 .darkMode h3
@@ -951,7 +956,7 @@ footer {
 .bigImage img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -970,7 +975,7 @@ footer {
 .topLeftImage img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
@@ -1052,7 +1057,7 @@ footer {
 .middleTopRightIMG img {
     width: 100%;
     height: 100%;
-    object-fit: auto;
+    object-fit: other;
 	border-radius: 8px;
 	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
